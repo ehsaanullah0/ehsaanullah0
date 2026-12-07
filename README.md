@@ -6,7 +6,28 @@ i have these projects
 - EHSAAN QR
 - EHSAAN COMPRESS
 - EHSAAN FLOW
-  
+
+## ⭐ EHSAAN STUDIO — GitHub Star History
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-light.svg">
+    <img alt="EHSAAN Studio combined GitHub star history for EhsaanPlay, EHSAAN QR, EHSAAN Flow and EHSAAN Compress" src="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Four products · Four colours · Automatically refreshed every hour · Adapts to your GitHub light/dark theme</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ehsaanullah0/ehsaanplay">EhsaanPlay</a> ·
+  <a href="https://github.com/ehsaanullah0/ehsaanqr">EHSAAN QR</a> ·
+  <a href="https://github.com/ehsaanullah0/ehsaanflow">EHSAAN Flow</a> ·
+  <a href="https://github.com/ehsaanullah0/ehsaancompress">EHSAAN Compress</a>
+</p>
+
 <p align="center">
   <a href="https://instagram.com/csehsaan">
     <img src="https://img.shields.io/badge/INSTAGRAM-D3D3D3?style=for-the-badge&logo=instagram&logoColor=111111&labelColor=D3D3D3" />
