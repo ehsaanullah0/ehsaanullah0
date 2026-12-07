@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  metadata: read
 
 concurrency:
   group: ehsaan-studio-star-history
@@ -29,6 +30,8 @@ jobs:
           python-version: "3.x"
 
       - name: Generate combined star-history graphics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_ehsaan_star_history.py
 
       - name: Commit updated history and graphics
