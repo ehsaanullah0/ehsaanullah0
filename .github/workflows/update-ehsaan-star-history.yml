@@ -29,8 +29,6 @@ jobs:
           python-version: "3.x"
 
       - name: Generate combined star-history graphics
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/update_ehsaan_star_history.py
 
       - name: Commit updated graphics
