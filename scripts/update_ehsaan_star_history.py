@@ -3,6 +3,7 @@
 import datetime as dt
 import html
 import json
+import os
 import urllib.request
 from collections import Counter
 from pathlib import Path
@@ -25,6 +26,9 @@ def api_json(url, accept="application/vnd.github+json"):
         "Accept": accept,
         "User-Agent": "ehsaan-studio-star-history",
     })
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
 
