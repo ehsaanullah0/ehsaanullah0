@@ -17,7 +17,6 @@ REPOSITORIES = [
     ("EHSAAN Flow", "ehsaanullah0/ehsaanflow", "#4285f4"),
     ("EHSAAN Compress", "ehsaanullah0/ehsaancompress", "#9b6bdb"),
 ]
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = Path("assets/star-history")
 WIDTH, HEIGHT = 1100, 560
 LEFT, RIGHT, TOP, BOTTOM = 92, 52, 174, 94
@@ -29,8 +28,6 @@ def github_json(url: str):
         "Accept": "application/vnd.github.star+json",
         "User-Agent": "ehsaan-studio-star-history",
     }
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.load(response), response.headers.get("Link", "")
