@@ -42,3 +42,4 @@ jobs:
           else
             echo "Star-history graphics are already up to date."
           fi
+
