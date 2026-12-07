@@ -1,6 +1,10 @@
 name: Update EHSAAN Studio star history
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-ehsaan-star-history.yml"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
