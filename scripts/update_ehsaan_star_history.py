@@ -109,7 +109,7 @@ def build_svg(history, theme):
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="30" fill="{bg}"/>',
         f'<rect x="12" y="12" width="{WIDTH-24}" height="{HEIGHT-24}" rx="26" fill="{card}"/>',
         f'<text x="58" y="66" fill="{fg}" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="750">EHSAAN STUDIO</text>',
-        f'<text x="60" y="96" fill="{muted}" font-family="Inter,Arial,sans-serif" font-size="15">GitHub stars across all products · since Sep 2026</text>',
+        f'<text x="60" y="96" fill="{muted}" font-family="Inter,Arial,sans-serif" font-size="15">Daily cumulative history · since Sep 2026</text>',
         f'<text x="{WIDTH-58}" y="68" text-anchor="end" fill="{fg}" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="750">{total:,}</text>',
         f'<text x="{WIDTH-58}" y="96" text-anchor="end" fill="{muted}" font-family="Inter,Arial,sans-serif" font-size="14">TOTAL STARS</text>',
     ]
@@ -130,7 +130,9 @@ def build_svg(history, theme):
         ]
     label_indices = sorted(set([0, len(points)//3, (2*len(points))//3, len(points)-1]))
     for i in label_indices:
-        label = points[i]["date"][5:7] + "-" + points[i]["date"][2:4]
+        month = int(points[i]["date"][5:7])
+        year = points[i]["date"][2:4]
+        label = dt.date(2000, month, 1).strftime("%b") + " '" + year
         parts.append(f'<text x="{x(i):.1f}" y="{HEIGHT-40}" text-anchor="middle" fill="{muted}" font-family="Inter,Arial,sans-serif" font-size="13">{label}</text>')
     for label, repo, color in PRODUCTS:
         values = [p["counts"].get(repo, 0) for p in points]
