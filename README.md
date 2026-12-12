@@ -7,26 +7,42 @@ i have these projects
 - EHSAAN COMPRESS
 - EHSAAN FLOW
 
-## ⭐ EHSAAN STUDIO — GitHub Star History
+## ✦ EHSAAN STUDIO — Project Collection
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-light.svg">
-    <img alt="EHSAAN Studio combined GitHub star history for EhsaanPlay, EHSAAN QR, EHSAAN Flow and EHSAAN Compress" src="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-stars-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-projects-light.svg">
+    <img alt="EHSAAN Studio — four independent projects" src="https://raw.githubusercontent.com/ehsaanullah0/ehsaanullah0/main/assets/star-history/ehsaan-studio-projects-light.svg" width="100%">
   </picture>
 </p>
 
-<p align="center">
-  <sub>Four products · Four colours · Automatically refreshed every hour · Adapts to your GitHub light/dark theme</sub>
-</p>
+<p align="center"><strong>LIVE COMMUNITY STARS</strong><br><sub>Counts are fetched live from GitHub — no scheduled workflow, stored snapshots, or manual updates.</sub></p>
 
-<p align="center">
-  <a href="https://github.com/ehsaanullah0/ehsaanplay">EhsaanPlay</a> ·
-  <a href="https://github.com/ehsaanullah0/ehsaanqr">EHSAAN QR</a> ·
-  <a href="https://github.com/ehsaanullah0/ehsaanflow">EHSAAN Flow</a> ·
-  <a href="https://github.com/ehsaanullah0/ehsaancompress">EHSAAN Compress</a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/ehsaanullah0/ehsaanplay"><strong>🔴 EhsaanPlay</strong></a><br>
+      <sub>Media · Diary · Discovery</sub><br><br>
+      <a href="https://github.com/ehsaanullah0/ehsaanplay"><img alt="EhsaanPlay stars" src="https://img.shields.io/github/stars/ehsaanullah0/ehsaanplay?style=for-the-badge&label=STARS&color=ef5350&labelColor=29252e"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/ehsaanullah0/ehsaanqr"><strong>🟡 EHSAAN QR</strong></a><br>
+      <sub>Create · Scan · Share</sub><br><br>
+      <a href="https://github.com/ehsaanullah0/ehsaanqr"><img alt="EHSAAN QR stars" src="https://img.shields.io/github/stars/ehsaanullah0/ehsaanqr?style=for-the-badge&label=STARS&color=e6a817&labelColor=29252e"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/ehsaanullah0/ehsaanflow"><strong>🔵 EHSAAN Flow</strong></a><br>
+      <sub>Tasks · Routines · Focus</sub><br><br>
+      <a href="https://github.com/ehsaanullah0/ehsaanflow"><img alt="EHSAAN Flow stars" src="https://img.shields.io/github/stars/ehsaanullah0/ehsaanflow?style=for-the-badge&label=STARS&color=4285f4&labelColor=29252e"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/ehsaanullah0/ehsaancompress"><strong>🟣 EHSAAN Compress</strong></a><br>
+      <sub>Compress · Optimise</sub><br><br>
+      <a href="https://github.com/ehsaanullah0/ehsaancompress"><img alt="EHSAAN Compress stars" src="https://img.shields.io/github/stars/ehsaanullah0/ehsaancompress?style=for-the-badge&label=STARS&color=9b6bdb&labelColor=29252e"></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://instagram.com/csehsaan">
