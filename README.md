@@ -48,12 +48,16 @@
 </p>
 
 <p>
-  <sub>Found a security flaw or bug? Report it at <a href="mailto:worsmon@proton.me">worsmon@proton.me</a></sub>
-</p>
-
-<p>
-  <a href="https://ehsaan.odoo.com/support">
-    <img width="360" alt="Support Ehsaan" src="https://github.com/user-attachments/assets/91e1530d-02fc-4755-b667-6c2562283736" />
+  <a href="mailto:worsmon@proton.me">
+    <img src="./assets/btn-mail.svg" alt="Email worsmon@proton.me" height="48" />
+  </a>
+  &nbsp;
+  <a href="https://csehsaanstudio.pages.dev">
+    <img src="./assets/btn-website.svg" alt="Visit Website" height="48" />
+  </a>
+  &nbsp;
+  <a href="https://csehsaanstudio.pages.dev/#support">
+    <img src="./assets/btn-support.svg" alt="Support Me" height="48" />
   </a>
 </p>
 
