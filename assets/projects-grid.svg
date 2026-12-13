@@ -1,0 +1,49 @@
+<svg width="840" height="310" viewBox="0 0 840 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: EhsaanPlay -->
+  <rect x="0" y="0" width="410" height="145" rx="24" fill="#1D1B20"/>
+  <rect x="0.75" y="0.75" width="408.5" height="143.5" rx="23.25" stroke="#49454F" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="20" y="18" width="98" height="24" rx="12" fill="#4F378B"/>
+  <text x="32" y="34" fill="#EADDFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">★ 92 STARS</text>
+  <rect x="310" y="18" width="80" height="24" rx="12" fill="#2B2930"/>
+  <text x="323" y="34" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">TypeScript</text>
+  <text x="20" y="68" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">EhsaanPlay</text>
+  <text x="20" y="92" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">No more struggle to find movies when sitting</text>
+  <text x="20" y="110" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">in front of the TV — fast discovery &amp; browsing.</text>
+  <text x="20" y="132" fill="#D0BCFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">github.com/ehsaanullah0/ehsaanplay →</text>
+
+  <!-- Card 2: EhsaanQR -->
+  <rect x="430" y="0" width="410" height="145" rx="24" fill="#1D1B20"/>
+  <rect x="430.75" y="0.75" width="408.5" height="143.5" rx="23.25" stroke="#49454F" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="450" y="18" width="90" height="24" rx="12" fill="#633B48"/>
+  <text x="462" y="34" fill="#FFD8E4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">★ 6 STARS</text>
+  <rect x="740" y="18" width="80" height="24" rx="12" fill="#2B2930"/>
+  <text x="753" y="34" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">TypeScript</text>
+  <text x="450" y="68" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">EhsaanQR</text>
+  <text x="450" y="92" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">Feature-rich QR code generator with custom</text>
+  <text x="450" y="110" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">styling, instant previews, and active updates.</text>
+  <text x="450" y="132" fill="#EFB8C8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">github.com/ehsaanullah0/ehsaanqr →</text>
+
+  <!-- Card 3: EhsaanCompress -->
+  <rect x="0" y="165" width="410" height="145" rx="24" fill="#1D1B20"/>
+  <rect x="0.75" y="165.75" width="408.5" height="143.5" rx="23.25" stroke="#49454F" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="20" y="183" width="90" height="24" rx="12" fill="#4A4458"/>
+  <text x="32" y="199" fill="#E8DEF8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">★ 4 STARS</text>
+  <rect x="310" y="183" width="80" height="24" rx="12" fill="#2B2930"/>
+  <text x="323" y="199" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">TypeScript</text>
+  <text x="20" y="233" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">EhsaanCompress</text>
+  <text x="20" y="257" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">Simple image compression for govt. portals</text>
+  <text x="20" y="275" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">and KB-restricted forms with live preview.</text>
+  <text x="20" y="297" fill="#CCC2DC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">github.com/ehsaanullah0/ehsaancompress →</text>
+
+  <!-- Card 4: EhsaanFlow -->
+  <rect x="430" y="165" width="410" height="145" rx="24" fill="#1D1B20"/>
+  <rect x="430.75" y="165.75" width="408.5" height="143.5" rx="23.25" stroke="#49454F" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="450" y="183" width="90" height="24" rx="12" fill="#334857"/>
+  <text x="462" y="199" fill="#CBE6FF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">★ 3 STARS</text>
+  <rect x="740" y="183" width="80" height="24" rx="12" fill="#2B2930"/>
+  <text x="753" y="199" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">TypeScript</text>
+  <text x="450" y="233" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">EhsaanFlow</text>
+  <text x="450" y="257" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">A well-established project management and</text>
+  <text x="450" y="275" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">task organizer built for clarity and speed.</text>
+  <text x="450" y="297" fill="#A8C7FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">github.com/ehsaanullah0/ehsaanflow →</text>
+</svg>
