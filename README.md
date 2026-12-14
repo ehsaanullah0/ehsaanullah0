@@ -10,30 +10,28 @@
 
 <p>
   <a href="mailto:worsmon@proton.me">
-    <img src="./assets/btn-mail.svg" alt="Email worsmon@proton.me" height="44" />
+    <img src="./assets/btn-mail.svg" alt="Email worsmon@proton.me" width="32%" />
   </a>
-  &nbsp;
   <a href="https://csehsaanstudio.pages.dev">
-    <img src="./assets/btn-website.svg" alt="Visit Website" height="44" />
+    <img src="./assets/btn-website.svg" alt="Website csehsaanstudio.pages.dev" width="32%" />
   </a>
-  &nbsp;
   <a href="https://csehsaanstudio.pages.dev/#support">
-    <img src="./assets/btn-support.svg" alt="Support Me" height="44" />
+    <img src="./assets/btn-support.svg" alt="Support csehsaanstudio.pages.dev" width="32%" />
   </a>
 </p>
 
 <p>
   <a href="https://instagram.com/csehsaan">
-    <img src="https://img.shields.io/badge/Instagram-1D1B20?style=for-the-badge&logo=instagram&logoColor=E6E0E9" alt="Instagram" />
+    <img src="./assets/btn-instagram.svg" alt="Instagram @csehsaan" width="24%" />
   </a>
   <a href="https://facebook.com/csehsaan">
-    <img src="https://img.shields.io/badge/Facebook-1D1B20?style=for-the-badge&logo=facebook&logoColor=E6E0E9" alt="Facebook" />
+    <img src="./assets/btn-facebook.svg" alt="Facebook @csehsaan" width="24%" />
   </a>
   <a href="https://x.com/csehsaan">
-    <img src="https://img.shields.io/badge/X-1D1B20?style=for-the-badge&logo=x&logoColor=E6E0E9" alt="X" />
+    <img src="./assets/btn-x.svg" alt="X @csehsaan" width="24%" />
   </a>
   <a href="https://youtube.com/@csehsaan">
-    <img src="https://img.shields.io/badge/YouTube-1D1B20?style=for-the-badge&logo=youtube&logoColor=E6E0E9" alt="YouTube" />
+    <img src="./assets/btn-youtube.svg" alt="YouTube @csehsaan" width="24%" />
   </a>
 </p>
 

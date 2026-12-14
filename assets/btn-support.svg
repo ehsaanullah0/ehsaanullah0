@@ -1,7 +1,8 @@
-<svg width="168" height="44" viewBox="0 0 168 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="168" height="44" rx="22" fill="#2B2930"/>
-  <rect x="0.5" y="0.5" width="167" height="43" rx="21.5" stroke="#36343B" stroke-width="1"/>
-  <path d="M26 28.35L25.15 27.58C22.1 24.81 20.1 23 20.1 20.77C20.1 18.95 21.53 17.52 23.35 17.52C24.38 17.52 25.37 18 26 18.75C26.63 18 27.62 17.52 28.65 17.52C30.47 17.52 31.9 18.95 31.9 20.77C31.9 23 29.9 24.81 26.85 27.58L26 28.35Z" fill="#EFB8C8"/>
-  <text x="43" y="26.5" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Support</text>
-  <text x="142" y="26.5" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">→</text>
+<svg width="272" height="76" viewBox="0 0 272 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="272" height="76" rx="20" fill="#2B2930"/>
+  <!-- 10-point M3 scalloped badge -->
+  <path d="M40 16 L44.2 19.6 L49.6 18.6 L51.4 23.8 L56.4 26.2 L55.2 31.6 L58.4 36.2 L54.6 40.2 L55.2 45.6 L50.0 47.4 L47.6 52.4 L42.2 51.2 L38.0 54.4 L33.8 50.8 L28.4 51.8 L26.6 46.6 L21.6 44.2 L22.8 38.8 L19.6 34.2 L23.4 30.2 L22.8 24.8 L28.0 23.0 L30.4 18.0 L35.8 19.2 Z" fill="#484452"/>
+  <path d="M39 42.35L38.02 41.46C34.54 38.3 32.25 36.22 32.25 33.67C32.25 31.59 33.88 29.96 35.96 29.96C37.14 29.96 38.27 30.51 39 31.37C39.73 30.51 40.86 29.96 42.04 29.96C44.12 29.96 45.75 31.59 45.75 33.67C45.75 36.22 43.46 38.3 39.98 41.46L39 42.35Z" fill="#EFB8C8"/>
+  <text x="72" y="35" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Support</text>
+  <text x="72" y="53" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">csehsaanstudio.pages.dev</text>
 </svg>

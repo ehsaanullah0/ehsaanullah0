@@ -1,0 +1,8 @@
+<svg width="202" height="68" viewBox="0 0 202 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="202" height="68" rx="20" fill="#2B2930"/>
+  <path d="M36 14 L39.8 17.2 L44.6 16.3 L46.2 21.0 L50.7 23.1 L49.6 28.0 L52.5 32.1 L49.1 35.7 L49.6 40.5 L44.9 42.1 L42.8 46.6 L38.0 45.5 L34.2 48.4 L30.4 45.2 L25.6 46.1 L24.0 41.4 L19.5 39.3 L20.6 34.4 L17.7 30.3 L21.1 26.7 L20.6 21.9 L25.3 20.3 L27.4 15.8 L32.2 16.9 Z" fill="#484452"/>
+  <rect x="27.5" y="25.5" width="15" height="11" rx="3" stroke="#E6E0E9" stroke-width="1.6"/>
+  <path d="M33.5 28.5L38 31L33.5 33.5V28.5Z" fill="#E6E0E9"/>
+  <text x="64" y="31" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">YouTube</text>
+  <text x="64" y="48" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500">@csehsaan</text>
+</svg>
