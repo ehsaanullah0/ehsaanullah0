@@ -4,9 +4,15 @@
   <img src="./assets/hero-card.svg" alt="CS Ehsaan Ullah — Material 3 Expressive Profile Card" width="100%" />
 </a>
 
+<br />
+
 <img src="./assets/projects-grid.svg" alt="Featured Projects" width="100%" />
 
-<img src="./assets/more-apps.svg" alt="More Apps and Experiments" width="100%" />
+<br />
+
+<img src="./assets/github-activity.svg" alt="GitHub Activity" width="100%" />
+
+<br />
 
 <p>
   <a href="mailto:worsmon@proton.me">
