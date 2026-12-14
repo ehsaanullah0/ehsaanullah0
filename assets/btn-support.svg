@@ -1,7 +1,7 @@
-<svg width="210" height="48" viewBox="0 0 210 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="210" height="48" rx="24" fill="#3B2D38"/>
-  <rect x="0.75" y="0.75" width="208.5" height="46.5" rx="23.25" stroke="#EFB8C8" stroke-opacity="0.45" stroke-width="1.5"/>
-  <circle cx="28" cy="24" r="14" fill="#EFB8C8"/>
-  <path d="M28 30.35L27.15 29.58C24.1 26.81 22.1 25 22.1 22.77C22.1 20.95 23.53 19.52 25.35 19.52C26.38 19.52 27.37 20 28 20.75C28.63 20 29.62 19.52 30.65 19.52C32.47 19.52 33.9 20.95 33.9 22.77C33.9 25 31.9 26.81 28.85 29.58L28 30.35Z" fill="#492532"/>
-  <text x="52" y="28.5" fill="#FFD8E4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Support Me →</text>
+<svg width="168" height="44" viewBox="0 0 168 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="168" height="44" rx="22" fill="#2B2930"/>
+  <rect x="0.5" y="0.5" width="167" height="43" rx="21.5" stroke="#36343B" stroke-width="1"/>
+  <path d="M26 28.35L25.15 27.58C22.1 24.81 20.1 23 20.1 20.77C20.1 18.95 21.53 17.52 23.35 17.52C24.38 17.52 25.37 18 26 18.75C26.63 18 27.62 17.52 28.65 17.52C30.47 17.52 31.9 18.95 31.9 20.77C31.9 23 29.9 24.81 26.85 27.58L26 28.35Z" fill="#EFB8C8"/>
+  <text x="43" y="26.5" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Support</text>
+  <text x="142" y="26.5" fill="#CAC4D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">→</text>
 </svg>

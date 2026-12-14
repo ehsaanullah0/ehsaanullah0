@@ -1,7 +1,6 @@
-<svg width="240" height="48" viewBox="0 0 240 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="240" height="48" rx="24" fill="#2B2930"/>
-  <rect x="0.75" y="0.75" width="238.5" height="46.5" rx="23.25" stroke="#49454F" stroke-opacity="0.7" stroke-width="1.5"/>
-  <circle cx="28" cy="24" r="14" fill="#4F378B"/>
-  <path d="M21.5 19.5H34.5C35.05 19.5 35.5 19.95 35.5 20.5V27.5C35.5 28.05 35.05 28.5 34.5 28.5H21.5C20.95 28.5 20.5 28.05 20.5 27.5V20.5C20.5 19.95 20.95 19.5 21.5 19.5ZM28 24.75L34 21H22L28 24.75Z" fill="#EADDFF"/>
-  <text x="52" y="28.5" fill="#F3EDF7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">worsmon@proton.me</text>
+<svg width="220" height="44" viewBox="0 0 220 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="44" rx="22" fill="#1D1B20"/>
+  <rect x="0.5" y="0.5" width="219" height="43" rx="21.5" stroke="#36343B" stroke-width="1"/>
+  <path d="M22 17.5H34C34.55 17.5 35 17.95 35 18.5V25.5C35 26.05 34.55 26.5 34 26.5H22C21.45 26.5 21 26.05 21 25.5V18.5C21 17.95 21.45 17.5 22 17.5ZM28 22.5L33.5 19H22.5L28 22.5Z" fill="#CAC4D0"/>
+  <text x="45" y="26.5" fill="#E6E0E9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">worsmon@proton.me</text>
 </svg>
